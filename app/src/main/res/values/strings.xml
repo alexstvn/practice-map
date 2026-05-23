@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">NUMAD26Sp_Team11_PracticeMap</string>
+    <string name="app_title">PracticeMap</string>
+    <string name="upload_new_score">Upload new score</string>
+    <string name="view_library">View Library</string>
+    <string name="upload_score">Upload Score</string>
+    <string name="score_name">Score Name</string>
+    <string name="untitled">Untitled</string>
+    <string name="practice_frequency">Practice Frequency</string>
+    <string name="every">Every</string>
+    <string name="_3">3</string>
+    <string name="days">days</string>
+    <string name="select_pdf">Select PDF</string>
+    <string name="continue_button">Continue</string>
+    <string name="choose_another_pdf">Choose Another PDF</string>
+    <string name="edit_score">Edit Score</string>
+    <string name="add_section">Add Section</string>
+    <string name="add_to_prev_section">Add To Previous Section</string>
+    <string name="return_to_view_mode">Return to view mode</string>
+    <string name="select_section">Select Section</string>
+    <string name="practiced_all">Practiced All</string>
+    <string name="edit_sections">Edit Sections</string>
+    <string name="score_default">Score default: —</string>
+    <string name="last_practiced">Last Practiced</string>
+    <string name="never">Never</string>
+    <string name="practiced_today">Practiced Today</string>
+    <string name="save">Save</string>
+    <string name="add_notes">Add notes...</string>
+    <string name="notes">Notes</string>
+    <string name="mark_as_completed">Mark as Completed</string>
+    <string name="undo">Undo</string>
+    <string name="redo">Redo</string>
+    <string name="complete">Complete</string>
+    <string name="next_page">Next Page</string>
+    <string name="delete_score">Delete score</string>
+</resources>
